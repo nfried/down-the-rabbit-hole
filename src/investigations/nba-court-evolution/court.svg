@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-55 -55 1050 610">
+<defs>
+<pattern id="wood" width="227" height="60" patternUnits="userSpaceOnUse">
+<path fill="#e6ba82" d="M0 0h227v60H0z"/>
+<path fill="#efca95" d="M0 0h227v9H0zM47 30h180v9H47zM0 50h112v9H0z"/>
+<path fill="#c58248" opacity=".3" d="M0 10h64v10H0zM127 40h100v10H127zM89 20h108v10H89z"/>
+<path stroke="#905324" stroke-width=".65" opacity=".48" d="M0 0H227M0 10H227M0 20H227M0 30H227M0 40H227M0 50H227M67 0v10M158 10v10M89 20v10M47 30v10M127 40v10M112 50v10"/>
+</pattern>
+<filter id="print"><feTurbulence baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="end" stroke="#fff5d9" stroke-width="3" fill="none">
+<path d="M0 30H142A237.5 237.5 0 0 1 142 470H0"/>
+<path fill="#326150" d="M0 170H190V330H0Z"/>
+<path d="M190 190a60 60 0 0 1 0 120M0 190h190M0 310h190M52.5 210a40 40 0 0 1 0 80M40 210h12.5M40 290h12.5"/>
+<path stroke-dasharray="10 7" d="M190 190a60 60 0 0 0 0 120"/>
+<path d="M70 161v9m30-9v9m30-9v9m30-9v9M70 330v9m30-9v9m30-9v9m30-9v9M280 0v30m0 440v30M40 220v60" />
+<circle cx="52.5" cy="250" r="7.5" stroke="#ed8c50"/>
+</g></defs>
+<path fill="#204c40" d="M-55-55H995V555H-55Z"/>
+<path fill="url(#wood)" d="M0 0H940V500H0Z"/>
+<use href="#end"/><use href="#end" transform="translate(940 500) rotate(180)"/>
+<g stroke="#fff5d9" stroke-width="3" fill="none"><path d="M0 0H940V500H0ZM470 0V500"/><circle cx="470" cy="250" r="60" fill="#b75c39"/><circle cx="470" cy="250" r="20"/></g>
+<path filter="url(#print)" opacity=".22" d="M-55-55H995V555H-55Z"/></svg>

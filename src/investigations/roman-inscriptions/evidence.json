@@ -1,0 +1,124 @@
+{
+  "sample": 157,
+  "cases": [
+    {
+      "title": "Ceres",
+      "sides": [
+        {
+          "edcs": "EDCS-16700085",
+          "reference": "AE 1904, 00058",
+          "place": "Sidi Jdidi / Aradi",
+          "coords": [
+            36.3510552,
+            9.6241481
+          ],
+          "record": "HD033150",
+          "id": 201095,
+          "group": "Training",
+          "text": "Cer Aug sac Erienus Pudens Iulia _ffida templum a solo de suo voto aedificaverunt _A_"
+        },
+        {
+          "edcs": "EDCS-24501013",
+          "reference": "CIL 08, 23859",
+          "place": "El Fahs / Castellum Biracsaccarensium",
+          "coords": [
+            36.382301,
+            9.9088592
+          ],
+          "record": "EDCS-24501013",
+          "id": 24501013,
+          "group": "Test",
+          "text": "Cereri Aug sac E eius Pudens Iulia f Fida templum a solo de suo voto aedificaverunt a"
+        }
+      ],
+      "km": 25.7,
+      "same": false
+    },
+    {
+      "title": "Caelestis",
+      "sides": [
+        {
+          "edcs": "EDCS-16700084",
+          "reference": "AE 1904, 00057",
+          "place": "Sidi Jdidi / Aradi",
+          "coords": [
+            36.3510552,
+            9.6241481
+          ],
+          "record": "HD033147",
+          "id": 201094,
+          "group": "Validation",
+          "text": "Caelesti Aug sacr _pro salute L Annioleni Albani voto fecit"
+        },
+        {
+          "edcs": "EDCS-24501012",
+          "reference": "CIL 08, 23858",
+          "place": "El Fahs / Castellum Biracsaccarensium",
+          "coords": [
+            36.382301,
+            9.9088592
+          ],
+          "record": "EDCS-24501012",
+          "id": 24501012,
+          "group": "Training",
+          "text": "Caealesti Aug sacr ro salute L Annioleni Albani voto fecit"
+        }
+      ],
+      "km": 25.7,
+      "same": false
+    },
+    {
+      "title": "Imperial dedication",
+      "sides": [
+        {
+          "edcs": "EDCS-16700003",
+          "reference": "AE 1903, 00241",
+          "place": "Sidi Jdidi / Aradi",
+          "coords": [
+            36.3510552,
+            9.6241481
+          ],
+          "record": "HD064248",
+          "id": 203173,
+          "group": "Test",
+          "text": "Baeatissimis florentissimisque temporibus ddd nnn Valentiniani Valentis et Gratiani invictissimorum semper Augg quorum clementia ac remissione orbem suum augere potest_ proconsulatu Pauli Constanti v c iud sacrar cognitionum et Paulini v c it legati almae Karthaginis_ cum locis omnibus ad se pertinentibus_ cur r p castelli Biracsaccarensium sumptu_ ex consensu civium a fundamentis coeptum extruxit_curatorque cum suo ordine dedicaverunt"
+        },
+        {
+          "edcs": "EDCS-24501003",
+          "reference": "CIL 08, 23849",
+          "place": "El Fahs / Castellum Biracsaccarensium",
+          "coords": [
+            36.382301,
+            9.9088592
+          ],
+          "record": "EDCS-24501003",
+          "id": 24501003,
+          "group": "Test",
+          "text": "Baeatissimis florentissi ddd nnn Valentiniani Valentis e simorum semper Auggg quorum clem sione orbem suum augeri ott proconsulatu Pauli Constanti v et Paulini v c it legati almae Karthag cum locis omnibus ad se pertinentibu cur r p castelli Biracsaccarensium sum civium a fundamentis coeptum ex ad que cum suo ordine"
+        }
+      ],
+      "km": 25.7,
+      "same": false
+    }
+  ],
+  "total": 180205,
+  "groups": {
+    "Training": 144265,
+    "Validation": 17950,
+    "Test": 17990
+  },
+  "results": {
+    "literal": {
+      "records": 105,
+      "pairs": 134
+    },
+    "letters": {
+      "records": 170,
+      "pairs": 212
+    },
+    "latin": {
+      "records": 173,
+      "pairs": 215
+    }
+  }
+}

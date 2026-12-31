@@ -1,0 +1,136 @@
+article:has(.courts) :is(p, figcaption) a,
+.courts button {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--color-pine);
+}
+.courts {
+  border-block: 1px solid #bab8ab;
+  padding: 24px 0;
+  font-size: 17px;
+}
+.courts legend,
+.counts,
+.courts small {
+  font: 14px/1.6 var(--font-mono);
+  color: var(--color-pine);
+}
+.courts legend {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+.seasons,
+.layer-list,
+.compare-row,
+.presets,
+.compare-row label,
+.layer-list label,
+.counts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+.seasons {
+  gap: 4px;
+}
+.courts .seasons button {
+  flex: auto;
+  padding: 10px 12px;
+  background: #eeeee7;
+  text-decoration: none;
+  font-weight: 600;
+}
+.courts .seasons button:hover {
+  background: #dce6db;
+}
+.courts .seasons button[aria-pressed="true"] {
+  color: white;
+  background: var(--color-pine);
+}
+.compare-row {
+  justify-content: space-between;
+  margin: 20px 0 30px;
+}
+.courts select {
+  width: auto;
+  margin: 0;
+  height: 40px;
+}
+.courts input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-pine);
+}
+.layer-list label {
+  gap: 8px;
+  cursor: pointer;
+  min-height: 36px;
+}
+.courts button {
+  cursor: pointer;
+  min-height: 40px;
+}
+.single {
+  max-width: 900px;
+  margin: auto;
+}
+.paired {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.court-view h3 {
+  font-size: 25px;
+  margin-bottom: 16px;
+}
+.court-view p {
+  font-size: 18px;
+  max-width: 70ch;
+  margin: 0 auto 26px;
+}
+.counts {
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.counts b {
+  font-size: 21px;
+}
+.counts b + b {
+  margin-left: 18px;
+}
+.presets {
+  margin: 10px 0;
+}
+.courts small {
+  color: #56584d;
+}
+@media (max-width: 800px) {
+  .paired {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .courts .seasons button {
+    font-size: 16px;
+    padding: 10px;
+  }
+  .compare-row label {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .court-view svg {
+    animation: court-enter 0.22s ease-out;
+  }
+  @keyframes court-enter {
+    from {
+      opacity: 0.55;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

@@ -1,0 +1,252 @@
+@import "tailwindcss" source("./");
+@theme {
+  --color-paper: #faf9f6;
+  --color-ink: #242424;
+  --color-pine: #245442;
+  --color-clay: #b85c38;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font: 19px/1.52 var(--font-sans);
+}
+#root {
+  max-width: 1140px;
+  width: 88%;
+  margin: auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+header,
+footer,
+nav,
+.brand {
+  display: flex;
+  align-items: center;
+}
+header,
+footer {
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #aaa99d;
+}
+.brand,
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.brand {
+  gap: 12px;
+  font-size: 24px;
+}
+.brand img {
+  width: 46px;
+}
+nav {
+  gap: clamp(18px, 3vw, 42px);
+  font-size: 17px;
+  font-weight: 550;
+}
+a:hover,
+button,
+.more,
+.active,
+.feature:hover h2,
+.row:hover h3 {
+  color: var(--color-pine);
+}
+nav a:hover,
+.active,
+button,
+.more:hover,
+.feature:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 7px;
+  text-decoration-color: var(--color-clay);
+  cursor: pointer;
+}
+:where(a, input, select, button):focus-visible {
+  outline: 3px solid var(--color-pine);
+  outline-offset: 4px;
+}
+main {
+  flex: 1;
+  padding: clamp(44px, 5vw, 78px) 0 100px;
+  outline: none;
+}
+h1 {
+  font-size: clamp(43px, 5vw, 70px);
+  margin-bottom: 32px;
+}
+.intro {
+  text-align: center;
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+.intro h1 {
+  font-size: clamp(44px, 7.2vw, 99px);
+  letter-spacing: -0.055em;
+  margin-bottom: 14px;
+}
+.intro p,
+.lead {
+  font-size: clamp(20px, 1.8vw, 25px);
+  line-height: 1.4;
+  color: #514f47;
+}
+.feature {
+  display: grid;
+  align-items: center;
+  gap: 5%;
+  grid-template-columns: 54% 1fr;
+}
+.feature img {
+  width: 100%;
+}
+.label {
+  font: 14px/1.6 var(--font-mono);
+  letter-spacing: 0.06em;
+  color: var(--color-pine);
+  text-transform: uppercase;
+}
+.label span {
+  color: #984529;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.label span:before {
+  content: " / ";
+  color: #918f86;
+}
+h2 {
+  font-size: clamp(32px, 3vw, 42px);
+}
+.feature h2 {
+  font-size: clamp(35px, 3.65vw, 53px);
+  margin: 16px 0;
+}
+p {
+  color: #504f49;
+}
+.feature strong,
+.more {
+  display: inline-block;
+  color: var(--color-pine);
+  font-weight: 600;
+  font-size: 18px;
+}
+.feature strong {
+  margin-top: 24px;
+}
+section {
+  margin-top: 72px;
+}
+section h2 {
+  margin-bottom: 24px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 19% 1fr auto;
+  gap: 3%;
+  padding: 28px 0;
+  border-top: 1px solid #cccac0;
+}
+.row .label span {
+  display: block;
+}
+.row .label span:before {
+  content: none;
+}
+.row > span {
+  font-size: 26px;
+  color: var(--color-pine);
+}
+h3 {
+  font-size: clamp(25px, 2.2vw, 32px);
+}
+.row p {
+  margin-top: 9px;
+  max-width: 68ch;
+}
+footer {
+  border-top: 1px solid #aaa99d;
+  border-bottom: none;
+  font-size: 16px;
+}
+.filters {
+  margin: 32px 0;
+  font-size: 16px;
+}
+input,
+select {
+  display: block;
+  border: 1px solid #93948a;
+  width: 100%;
+  height: 46px;
+  margin-top: 6px;
+  padding: 0 12px;
+  font-size: 18px;
+}
+article > :not(figure, section),
+article section p {
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 22px;
+}
+article p {
+  font-size: 21px;
+}
+@media (max-width: 850px) {
+  header,
+  footer {
+    flex-direction: column;
+  }
+  .feature,
+  .row {
+    display: block;
+  }
+  .feature img {
+    margin-bottom: 28px;
+  }
+  .row > span {
+    display: none;
+  }
+  .row .label span {
+    display: inline;
+  }
+  .row .label span:before {
+    content: " / ";
+  }
+  .label {
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+  section {
+    margin-top: 48px;
+  }
+  nav {
+    font-size: 16px;
+    gap: 4vw;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .intro h1 {
+    line-height: 1.03;
+  }
+  section h2 {
+    margin-bottom: 16px;
+  }
+  .more {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+}

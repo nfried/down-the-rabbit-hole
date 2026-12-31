@@ -1,0 +1,219 @@
+article:has(.epigraphy) a:not(.row) {
+  color: var(--color-pine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+article .roman-copy p {
+  margin-bottom: 1.2em;
+}
+.roman-copy h2 {
+  margin: 1.25em 0 0.5em;
+}
+.epigraphy {
+  max-width: 980px;
+  margin: auto;
+  border-block: 1px solid #b8b4a6;
+  padding: 24px 0;
+}
+figure:has(.epigraphy) figcaption {
+  max-width: 980px;
+  margin: 12px auto;
+}
+.epigraphy .choices {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.epigraphy button {
+  background: #eeeee7;
+  flex: auto;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 10px 16px;
+  font-weight: 600;
+  font-size: 17px;
+}
+.epigraphy button:hover {
+  background: #e1e7dc;
+}
+.epigraphy button[aria-pressed="true"] {
+  background: var(--color-pine);
+  color: white;
+}
+.epigraphy svg {
+  width: 100%;
+  display: block;
+  margin: 18px auto;
+  max-width: 790px;
+}
+.editions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  margin: 26px 0;
+}
+.editions > div {
+  color: var(--color-pine);
+  border-top: 3px solid;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.editions > div + div {
+  color: #914124;
+}
+.editions h3 {
+  font-size: clamp(23px, 2.1vw, 30px);
+  margin: 10px 0;
+}
+.folio,
+.partition,
+.match-total span {
+  font: 15px/1.55 var(--font-mono);
+}
+.editions blockquote {
+  color: var(--color-ink);
+  font: clamp(20px, 1.8vw, 25px)/1.58 var(--font-serif);
+  margin: 24px 0;
+  overflow-wrap: anywhere;
+}
+.editions mark {
+  background: #f3dfae;
+  color: inherit;
+}
+.partition,
+.match-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #ccc8ba;
+  margin-top: auto;
+}
+.partition b {
+  font-size: 19px;
+}
+.epigraphy p {
+  font-size: 19px;
+  margin-bottom: 16px;
+}
+.epigraphy small {
+  display: block;
+  font-size: 16px;
+  color: #56564c;
+}
+.match-total span {
+  color: #984529;
+}
+@media (max-width: 720px) {
+  .editions {
+    grid-template-columns: 1fr;
+  }
+  .epigraphy button {
+    padding: 10px;
+  }
+  .epigraphy svg {
+    margin: 8px auto;
+  }
+  .partition {
+    font-size: 14px;
+  }
+}
+.city-count,
+.concordance {
+  max-width: 680px;
+  margin: 26px auto;
+}
+.city-count .match-total {
+  border: 0;
+}
+.city-count .tally {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 6px;
+  margin: 20px 0 30px;
+}
+.tally i {
+  height: 48px;
+  background: var(--color-pine);
+}
+.tally .removed {
+  background: transparent;
+  border: 2px dashed #a04c2c;
+}
+.city-count legend,
+.concordance caption {
+  font-weight: 650;
+  text-align: left;
+  padding-bottom: 10px;
+}
+.city-count label {
+  display: flex;
+  align-items: start;
+  gap: 14px;
+  padding: 15px 0;
+  border-top: 1px solid #cec9be;
+  cursor: pointer;
+}
+.city-count input {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin: 4px 0;
+  accent-color: #974323;
+}
+.city-count small {
+  margin-top: 6px;
+}
+.concordance table {
+  width: 100%;
+  text-align: left;
+  font-size: clamp(15px, 2vw, 19px);
+}
+.concordance :is(td, th) {
+  padding: 12px 4px;
+  border-bottom: 1px solid #ccc8ba;
+}
+.concordance td {
+  color: var(--color-pine);
+  font-family: var(--font-mono);
+}
+.record-example {
+  margin: 2rem 0;
+  padding: 1.3rem clamp(12px, 4vw, 32px);
+  background: #f0eee5;
+  border-left: 3px solid var(--color-pine);
+}
+.record-example figcaption {
+  font: 600 22px/1.25 var(--font-serif);
+  margin-bottom: 16px;
+}
+.record-example dl {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 10px 16px;
+  font-size: 18px;
+}
+.record-example dt {
+  color: var(--color-pine);
+  font-weight: 600;
+}
+.record-example dd:first-of-type,
+.record-example dd:last-child {
+  font: 15px/1.65 var(--font-mono);
+}
+@media (max-width: 560px) {
+  .record-example dl {
+    display: block;
+  }
+  .record-example dt {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  .record-example dd:last-child {
+    font-size: 13px;
+  }
+}

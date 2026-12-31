@@ -25,3 +25,7 @@ Define shared tokens once. Check contrast for each foreground and background pai
 - Use fine rules and occasional scientific illustrations with documented rights. Avoid dashboard grids, excessive rounded cards, gradients, shadows, decorative motion, gratuitous icons and emoji.
 
 Review real articles at desktop and mobile widths, with zoom and keyboard navigation. Check long titles, missing covers, dense labels and failed data loads.
+
+## Site assets
+
+The masthead rabbit in `src/rabbit.svg` and the decorative court in the NBA investigation are original SVGs. The court uses a 94 by 50 playing area and represents no particular season or venue. Source Serif 4 and Source Sans 3 use Fontsource variable packages. IBM Plex Mono uses the regular Latin subset. Vite serves the fonts locally. Retain the SIL Open Font License notices supplied in each package when distributing fonts.

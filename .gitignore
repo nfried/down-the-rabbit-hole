@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.local
+*.log
+.vscode/
+.DS_Store
+coverage/
+.venv/
+__pycache__/
+research/*/raw/
+*.tsbuildinfo

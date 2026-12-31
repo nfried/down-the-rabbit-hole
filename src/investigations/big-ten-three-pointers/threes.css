@@ -1,0 +1,165 @@
+.threes {
+  border-block: 1px solid #b3b6aa;
+  padding: 22px 0;
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.three-controls,
+.three-grid {
+  display: grid;
+  gap: clamp(20px, 4vw, 58px);
+  grid-template-columns: minmax(0, 1fr) minmax(270px, 30%);
+}
+.three-controls {
+  border-bottom: 1px solid #d6d7ca;
+  padding-bottom: 20px;
+  margin-bottom: 26px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.threes select {
+  background: transparent;
+  font-size: 17px;
+}
+.three-summary span,
+.three-rank b,
+.three-slider b,
+.three-rank button span,
+.threes table {
+  font: 14px var(--font-mono);
+}
+.three-summary h3 {
+  font-size: clamp(34px, 4vw, 56px);
+  margin: 7px 0;
+  color: var(--color-pine);
+}
+.three-summary strong {
+  color: #984529;
+}
+.three-key,
+.three-slider,
+.three-rank > div,
+.three-rank button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.three-key {
+  justify-content: start;
+  flex-wrap: wrap;
+  min-height: 40px;
+  gap: 6px 15px;
+  margin: 15px 0;
+  color: var(--color-pine);
+}
+.three-key b:before,
+.three-key button:before {
+  display: inline-block;
+  content: "";
+  width: 20px;
+  border-top: 3px solid;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.threes button,
+.threes summary {
+  cursor: pointer;
+}
+.threes svg {
+  cursor: crosshair;
+  display: block;
+}
+.threes text {
+  fill: #52564e;
+  font: 12px var(--font-mono);
+}
+.three-slider {
+  margin: 16px 0;
+  flex-wrap: wrap;
+  gap: 0;
+}
+.three-slider input {
+  accent-color: var(--color-pine);
+  margin: 0;
+  height: 32px;
+  cursor: pointer;
+  padding: 0;
+}
+.three-help {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+article:has(.threes) p a,
+.three-rank a,
+.three-help button,
+.threes summary {
+  color: var(--color-pine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.three-rank button {
+  width: 100%;
+  border-bottom: 1px solid #dedfd6;
+  padding: 5px 4px;
+  color: var(--color-ink);
+  min-height: 35px;
+}
+.three-rank button span {
+  color: #666;
+  text-align: right;
+  width: 24px;
+}
+.three-rank strong {
+  font-weight: 450;
+  margin-right: auto;
+}
+.three-rank button:hover,
+.three-rank button[aria-pressed="true"] {
+  background: #ecece3;
+}
+.three-rank button[aria-pressed="true"] strong {
+  font-weight: 700;
+  text-decoration: underline;
+}
+.three-mean {
+  background: var(--color-pine);
+  padding: 9px;
+  color: white;
+  margin-top: 12px;
+}
+.three-table {
+  overflow: auto;
+  max-height: 350px;
+}
+.threes table {
+  width: 100%;
+  text-align: right;
+  white-space: nowrap;
+}
+.threes :is(td, th) {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+.threes th {
+  text-align: left;
+}
+@media (max-width: 830px) {
+  .three-grid,
+  .three-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .three-rank button {
+    min-height: 44px;
+  }
+  .threes select {
+    font-size: 16px;
+  }
+  .three-key {
+    font-size: 15px;
+  }
+}
+.three-rank button,
+.three-key button {
+  text-decoration: none;
+}

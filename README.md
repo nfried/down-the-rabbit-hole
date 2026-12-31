@@ -4,19 +4,33 @@ A personal research journal for questions that start with an everyday observatio
 
 ## Current state
 
-This repository contains documentation only. There is no application, package manifest, development server, build, or deployment yet. No setup is needed to read or edit the documents.
+The static React site includes Home, a searchable investigation archive, Topics, About and lazy-loaded TSX articles. Four in-progress previews appear during development. There are no published articles, findings or interactive research graphics yet.
 
-## Planned development environment
+## Local development
 
-Work in Ubuntu under WSL 2 with Git, a Node.js LTS release compatible with the selected Vite version, and npm. Use Python 3 in an isolated environment for offline research as needed. Choose and record exact versions when scaffolding.
+In Ubuntu under WSL 2 use Git, Node 26.15.1 and npm (tested with 11.21.3). From the project root with nvm installed run
 
-The planned client uses React, strict TypeScript, React Router and Tailwind CSS. Vite will build a static site. Investigations can use JSON or CSV and add D3.js when the visual task warrants it.
+```sh
+nvm install
+npm ci
+npm run dev
+```
 
-## Intended workflow
+Open http://localhost:5173/ or the URL printed by Vite. Run `npm run typecheck`, `npm run lint` and `npm run build`. Use `npm run preview` to check the public version in dist/. An empty archive is expected until an entry is published or archived.
+
+The client uses strict TypeScript, React Router and Tailwind CSS. Use Python 3 separately for offline research as needed. Future articles can import reviewed JSON or CSV and add D3 when justified.
+
+## Workflow
 
 1. Read [the repository instructions](AGENTS.md) and [research standards](docs/research-methodology.md). Keep original evidence and processing steps together under `research/`.
 2. Follow [the investigation guide](docs/adding-an-investigation.md) to prepare a self-contained article with reviewed data under `src/investigations/`.
 3. Review the [architecture](docs/architecture.md) and [design guide](docs/design.md) before changing shared behavior or presentation.
-4. Once scripts and a lockfile exist, the proposed commands are `npm ci` and `npm run dev`. Before publication, run type checks, lint, tests and a production build. Preview the output on desktop and mobile under the intended hosting path.
+4. Before publication, run type checks, lint, tests and a production build. Preview the output on desktop and mobile under the intended hosting path.
 
 Publication, committing, pushing and deployment each require an explicit request.
+
+## Manual GitHub Pages publication
+
+Keep this repository private. Check the account name in the public Pages URL before enabling hosting. For a personal private repository, Pages requires a compatible paid plan. Preview the production build locally first. Only Published and Archived entries ship.
+
+In repository Settings, open Pages and select GitHub Actions as the source. Under Actions select Publish GitHub Pages and run it from main when ready. Only dist/ is uploaded. Pushes do not trigger deployment.
