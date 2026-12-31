@@ -77,7 +77,8 @@ export default defineConfig(({ command }) => ({
           if (
             command === "build" &&
             m.status !== "Published" &&
-            m.status !== "Archived"
+            m.status !== "Archived" &&
+            !(m.status === "In progress" && m.publicPreview === true)
           )
             continue;
           const path = "/src/investigations/" + slug + "/";

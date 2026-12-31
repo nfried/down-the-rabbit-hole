@@ -4,7 +4,7 @@ A personal research journal for questions that start with an everyday observatio
 
 ## Current state
 
-The static React site includes Home, a searchable investigation archive, Topics, About and lazy-loaded TSX articles. Four in-progress previews appear during development. There are no published articles, findings or interactive research graphics yet.
+The static React site includes Home, a searchable investigation archive, Topics, About and lazy-loaded TSX articles. Four in-progress previews appear during development. The production build includes interactive previews of the Charlotte courts, Big Ten and Roman inscriptions articles. The Labrador Duck entry appears only in development.
 
 ## Local development
 
@@ -16,7 +16,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:5173/ or the URL printed by Vite. Run `npm run typecheck`, `npm run lint` and `npm run build`. Use `npm run preview` to check the public version in dist/. An empty archive is expected until an entry is published or archived.
+Open http://localhost:5173/ or the URL printed by Vite. Run `npm run typecheck`, `npm run lint` and `npm run build`. Use `npm run preview` to check the public version in dist/.
 
 The client uses strict TypeScript, React Router and Tailwind CSS. Use Python 3 separately for offline research as needed. Future articles can import reviewed JSON or CSV and add D3 when justified.
 
@@ -31,6 +31,6 @@ Publication, committing, pushing and deployment each require an explicit request
 
 ## Manual GitHub Pages publication
 
-Keep this repository private. Check the account name in the public Pages URL before enabling hosting. For a personal private repository, Pages requires a compatible paid plan. Preview the production build locally first. Only Published and Archived entries ship.
+This repository is public. Keep private material out of Git, including unpublished source files that contain sensitive information. The production build includes Published and Archived entries plus In progress entries explicitly marked `publicPreview: true`.
 
 In repository Settings, open Pages and select GitHub Actions as the source. Under Actions select Publish GitHub Pages and run it from main when ready. Only dist/ is uploaded. Pushes do not trigger deployment.

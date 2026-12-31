@@ -7,5 +7,6 @@ export default {
   topics: ["Archaeology"],
   tags: ["Roman inscriptions", "Tunisia", "Aeneas"],
   status: "In progress",
+  publicPreview: true,
   featured: false,
 } satisfies Metadata;

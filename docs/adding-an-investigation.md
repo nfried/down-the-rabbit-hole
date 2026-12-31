@@ -22,6 +22,7 @@ Create `metadata.ts` in the investigation directory. Default-export a plain obje
 | status | Draft, In progress, Published or Archived |
 | coverImage | Optional decorative image filename next to metadata.ts (SVG, PNG, WebP or JPG) |
 | readingMinutes | Optional estimated duration in minutes |
+| publicPreview | Optional. Set to true only for an approved In progress preview. Omit for development only. |
 | featured | Boolean, initially false |
 
 Use ISO calendar dates (YYYY-MM-DD). Status describes editorial availability. A published investigation may still leave its central question open.

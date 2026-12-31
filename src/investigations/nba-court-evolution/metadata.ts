@@ -7,6 +7,7 @@ export default {
   topics: ["Sports"],
   tags: [],
   status: "In progress",
+  publicPreview: true,
   featured: true,
   coverImage: "court.svg",
 } satisfies Metadata;

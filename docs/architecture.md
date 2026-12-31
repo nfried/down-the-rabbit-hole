@@ -33,7 +33,7 @@ Create optional directories only when needed. Keep specialized code local until 
 3. Derive homepage features and the archive from the same registry. Metadata must avoid imports of article components, large datasets or chart libraries. The selected route loads its article through React.lazy with a Suspense loading state.
 4. Import small datasets locally. For larger files, load an imported asset URL on demand and handle parsing errors. Render public source notes with the article. Add D3 or another library only for a specific need such as scales or projections.
 
-Visibility rules allow Published entries on the homepage and in the archive. Archived entries retain links and appear in the archive and topic listings. Draft and In progress entries stay local. The plugin uses a build inclusion list for public modules if unpublished work lives alongside them. Filtering navigation alone can still ship private chunks. Inspect the built files and keep sensitive material out of the repository.
+Visibility rules allow Published entries on the homepage and in the archive. Archived entries retain links and appear in the archive and topic listings. Draft entries are always excluded from production. In progress entries require `publicPreview: true` to appear on the public site. They retain their status and follow the same listing rules as Published entries. The plugin uses a build inclusion list for public modules if unpublished work lives alongside them. Filtering navigation alone can still ship private chunks. Inspect the built files and keep sensitive material out of the repository.
 
 ## Routing and hosting
 

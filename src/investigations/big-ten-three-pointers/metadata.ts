@@ -7,5 +7,6 @@ export default {
   topics: ["Sports"],
   tags: [],
   status: "In progress",
+  publicPreview: true,
   featured: false,
 } satisfies Metadata;

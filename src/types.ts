@@ -5,6 +5,7 @@ export interface Metadata {
   topics: string[];
   tags: string[];
   status: "Draft" | "In progress" | "Published" | "Archived";
+  publicPreview?: boolean;
   featured: boolean;
   publicationDate?: string;
   lastUpdated?: string;
